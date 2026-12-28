@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Info API Key AI — Gratis, Limit, Cara Ambil</title>
+<meta name="description" content="Info API key AI gratis: Gemini, Groq, OpenRouter, Cloudflare Workers AI, Z.AI, Cerebras. Limit, cara ambil key, base URL, dan contoh kode.">
+<style>
+:root{--bg:#0b1020;--card:#141b33;--card2:#10172c;--text:#eef2ff;--muted:#a9b4d6;--line:#27335e;--accent:#7c5cff;--accent2:#00d4a6;--warn:#ffb020;--bad:#ff5c7a}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#2a1e6e 0,transparent 60%),radial-gradient(800px 450px at 0 0,#063b33 0,transparent 55%),var(--bg);color:var(--text)}
+a{color:#9db4ff}.wrap{max-width:1120px;margin:auto;padding:28px 18px 70px}
+header{padding:38px 0 18px}.badge{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--accent2);font-size:13px;font-weight:700;letter-spacing:.04em}
+h1{font-size:clamp(34px,6vw,62px);line-height:1.02;margin:16px 0 12px}h1 span{background:linear-gradient(90deg,#9d8cff,#00d4a6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:18px;line-height:1.65;max-width:760px}
+.warn{margin:22px 0;padding:16px 18px;border:1px solid #6b4a00;background:#2a2007;border-radius:16px;line-height:1.6}.warn b{color:var(--warn)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 14px}input[type=search]{flex:1;min-width:230px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card2);color:var(--text);font-size:16px}
+.chip{padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer;font-weight:700}.chip.on{background:var(--accent);border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:16px}
+.card{background:linear-gradient(180deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:start}.name{font-size:23px;font-weight:850}.tag{font-size:12px;font-weight:850;padding:5px 9px;border-radius:999px;white-space:nowrap}.free{background:#063b33;color:#5ff2cf}.trial{background:#3a2a05;color:#ffd166}.nokey{background:#26315f;color:#b9c7ff}.paid{background:#3d1220;color:#ff9db1}
+.muted{color:var(--muted);line-height:1.6}.limit{font-size:28px;font-weight:900;line-height:1.15}.limit small{display:block;font-size:13px;color:var(--muted);font-weight:650;margin-top:5px;line-height:1.5}
+ul{margin:0;padding-left:19px;color:var(--muted);line-height:1.65}code{background:#0a0f22;border:1px solid var(--line);padding:2px 6px;border-radius:7px;color:#c9d6ff;word-break:break-all}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.btn{display:inline-block;padding:11px 14px;border-radius:12px;background:var(--accent);color:white;text-decoration:none;font-weight:800;border:0;cursor:pointer}.btn.alt{background:transparent;border:1px solid var(--line);color:var(--text)}
+section{margin-top:46px}h2{font-size:30px;margin:0 0 14px}.panel{background:var(--card2);border:1px solid var(--line);border-radius:20px;padding:20px;line-height:1.7;color:var(--muted)}
+pre{overflow:auto;background:#070b18;border:1px solid var(--line);border-radius:16px;padding:16px;color:#dbe6ff;line-height:1.55}
+table{width:100%;border-collapse:collapse;overflow:hidden}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--text)}td{color:var(--muted)}
+.calc{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.calc label{display:grid;gap:7px;color:var(--muted);font-weight:700}.calc input,.calc select{padding:12px;border-radius:12px;border:1px solid var(--line);background:#0a0f22;color:var(--text);font-size:16px}
+#hasil{font-weight:800;color:var(--text)}
+footer{margin-top:50px;color:var(--muted);line-height:1.7;font-size:14px}
+@media(max-width:560px){.grid{grid-template-columns:1fr}th:nth-child(3),td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="badge">INFO API KEY AI • dicek 29 Des 2026</span>
+  <h1>Cari API key AI <span>gratis</span>, tanpa drama.</h1>
+  <p class="lead">Tempat lihat provider AI yang bisa dipakai gratis: limit hariannya berapa, perlu kartu atau tidak, cara ambil key-nya, base URL, dan cocoknya buat apa. Buat chatbot, bot, website, dan belajar ngoding.</p>
+  <div class="warn"><b>Penting:</b> situs ini cuma kasih info. <b>Jangan pernah tempel API key kamu di sini atau di situs publik mana pun.</b> API key itu seperti password — simpan di <code>.env</code> / secret server, jangan di-commit ke GitHub, jangan ditanam di kode website publik.</div>
+</header>
+
+<div class="tools">
+  <input id="cari" type="search" placeholder="Cari provider… contoh: groq, gemini, tanpa kartu">
+  <button class="chip on" data-f="semua">Semua</button>
+  <button class="chip" data-f="gratis">Gratis tanpa kartu</button>
+  <button class="chip" data-f="cepat">Paling cepat</button>
+  <button class="chip" data-f="banyak">Limit besar</button>
+</div>
+
+<div class="grid" id="grid"></div>
+
+<section>
+  <h2>Butuh berapa request per hari?</h2>
+  <div class="panel calc">
+    <label>Perkiraan request / hari
+      <input id="req" type="number" min="1" value="100">
+    </label>
+    <label>Kebutuhan utama
+      <select id="butuh">
+        <option value="chat">Chatbot / teks</option>
+        <option value="cepat">Jawaban super cepat</option>
+        <option value="banyak-model">Banyak pilihan model</option>
+        <option value="website">Website publik</option>
+      </select>
+    </label>
+    <button class="btn" onclick="hitung()">Kasih rekomendasi</button>
+    <p id="hasil"></p>
+  </div>
+</section>
+
+<section>
+  <h2>Ringkasan cepat</h2>
+  <div class="panel" style="overflow:auto">
+  <table>
+    <tr><th>Provider</th><th>Gratisnya</th><th>Catatan jujur</th></tr>
+    <tr><td><b>Google Gemini</b></td><td>Model Flash / Flash-Lite tertentu</td><td>Limit per project, lihat di AI Studio. Data free tier bisa dipakai Google untuk improve produk.</td></tr>
+    <tr><td><b>Groq</b></td><td>100 request/hari per model chat</td><td>Sangat cepat, tapi limit request sekarang kecil. Dulu 1.000/hari, dipangkas Des 2026.</td></tr>
+    <tr><td><b>OpenRouter</b></td><td>Model <code>:free</code> 50 request/hari</td><td>Satu key banyak model. Naik ke 1.000/hari kalau pernah beli kredit $10.</td></tr>
+    <tr><td><b>Cloudflare Workers AI</b></td><td>10.000 Neurons/hari</td><td>Enak kalau situsmu sudah di Cloudflare. Reset 00.00 UTC / 07.00 WIB.</td></tr>
+    <tr><td><b>Z.AI (GLM)</b></td><td>GLM Flash gratis</td><td>Limit resmi tidak dibuka publik; praktiknya concurrency kecil, jangan berharap unlimited.</td></tr>
+    <tr><td><b>Cerebras</b></td><td>Trial $5 / 30 hari</td><td>Bukan gratis permanen dan perlu metode pembayaran. Hati-hati, ini trial.</td></tr>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2>Contoh pakai key (OpenAI-compatible)</h2>
+  <div class="panel">
+    <p>Banyak provider di atas bisa dipanggil dengan format yang sama. Ganti base URL, model, dan isi key lewat environment variable — jangan tulis key asli di kode.</p>
+<pre>export AI_API_KEY="key-kamu-di-sini"
+
+curl https://api.groq.com/openai/v1/chat/completions \
+  -H "Authorization: Bearer $AI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "openai/gpt-oss-20b",
+    "messages": [{"role":"user","content":"Halo, jelaskan API key dengan bahasa sederhana"}]
+  }'</pre>
+    <p>Kalau kena <code>429</code>, artinya limit habis / terlalu cepat. Tunggu reset, kurangi request, atau pakai provider cadangan (failover). Membuat banyak akun/key untuk mengakali limit biasanya melanggar aturan provider — jangan.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Cara aman simpan API key</h2>
+  <div class="panel">
+    <ul>
+      <li>Simpan di <code>.env</code> lokal atau secret di Cloudflare / server, bukan di HTML/JavaScript publik.</li>
+      <li>Tambahkan <code>.env</code> ke <code>.gitignore</code> sebelum push ke GitHub.</li>
+      <li>Satu key per aplikasi, jadi kalau bocor tinggal cabut key itu saja.</li>
+      <li>Kalau key pernah terposting publik, anggap bocor: hapus/rotasi langsung di dashboard provider.</li>
+      <li>Untuk website publik, panggil AI dari backend/Worker kamu, bukan langsung dari browser pengunjung.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  Limit dan model gratis bisa berubah sewaktu-waktu — angka di sini dicek 29 Desember 2026 dari dokumentasi/halaman resmi provider dan ringkasan publik yang mengutipnya. Selalu cek dashboard provider sebelum mengandalkan angka untuk aplikasi beneran. Situs info independen, bukan afiliasi provider mana pun.
+</footer>
+</div>
+
+<script>
+const data=[
+{name:"Google Gemini (AI Studio)",tag:"GRATIS",cls:"free",cat:"gratis banyak",limit:"Flash-Lite ±500/hari",sub:"Model Flash tertentu ±20/hari; limit resmi per project terlihat di AI Studio setelah login.",desc:"Pilihan awal paling gampang kalau sudah punya akun Google. Cocok buat chatbot dan belajar.",points:["Ambil key di Google AI Studio → Get API key","Tanpa kartu untuk free tier","Limit per project, bukan per key — banyak key tidak menambah kuota","Reset request harian tengah malam Pacific"],url:"https://aistudio.google.com/apikey",base:"https://generativelanguage.googleapis.com"},
+{name:"Groq",tag:"GRATIS • CEPAT",cls:"free",cat:"gratis cepat",limit:"100 request/hari",sub:"Per model chat: 10/menit, 8.000 token/menit, 200.000 token/hari.",desc:"Jawaban ngebut banget. Enak buat demo dan bot kecil, tapi jangan andalkan buat trafik besar.",points:["Model chat: openai/gpt-oss-120b, gpt-oss-20b, qwen/qwen3.8-27b","Tanpa kartu untuk Free plan","Format OpenAI-compatible","Kena 429 kalau limit habis, tidak langsung ditagih"],url:"https://console.groq.com/keys",base:"https://api.groq.com/openai/v1"},
+{name:"OpenRouter",tag:"GRATIS",cls:"free",cat:"gratis banyak",limit:"50 request/hari",sub:"Model berakhiran :free, maks 20/menit. Pernah beli kredit $10 → 1.000/hari.",desc:"Satu key buat coba banyak model dari berbagai provider. Enak buat eksperimen ganti-ganti model.",points:["Pilih model ID berakhiran :free atau openrouter/free","Tanpa kartu untuk 50/hari","Request gagal juga bisa ikut menghitung limit","Reset 00.00 UTC / 07.00 WIB"],url:"https://openrouter.ai/keys",base:"https://openrouter.ai/api/v1"},
+{name:"Cloudflare Workers AI",tag:"GRATIS",cls:"free",cat:"gratis banyak",limit:"10.000 Neurons/hari",sub:"Kuota compute harian untuk semua model, reset 00.00 UTC / 07.00 WIB.",desc:"Paling enak kalau website/Worker kamu memang sudah di Cloudflare — key dan situs satu rumah.",points:["Buat API token Workers AI di dashboard Cloudflare","Plan Workers Free: lewat kuota = request gagal, bukan tagihan","Neurons bukan token; tiap model beda konsumsi","Bisa juga pakai AI binding di dalam Worker"],url:"https://dash.cloudflare.com/",base:"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1"},
+{name:"Z.AI (GLM Flash)",tag:"GRATIS",cls:"free",cat:"gratis banyak",limit:"Model Flash gratis",sub:"GLM-4.7-Flash, GLM-4.5-Flash, GLM-4.6V-Flash. Limit resmi hanya terlihat di console.",desc:"Alternatif model GLM gratis buat teks dan vision. Anggap limitnya kecil dan antre.",points:["Buat API key di console Z.AI","Format OpenAI-compatible","Concurrency free tier kecil (±1 request jalan bersamaan)","Model GLM lain di key yang sama bisa berbayar — cek nama model"],url:"https://z.ai/manage-apikey/apikey-list",base:"https://api.z.ai/api/paas/v4"},
+{name:"Cerebras",tag:"TRIAL $5",cls:"trial",cat:"cepat",limit:"Trial $5 / 30 hari",sub:"Bukan gratis permanen. Perlu metode pembayaran terverifikasi, kredit hangus setelah 30 hari.",desc:"Sangat cepat, tapi baca baik-baik: ini trial berbatas waktu, bukan free tier selamanya.",points:["Tidak ada free tier permanen","GPT-OSS 120B trial: 5/menit, 1 juta token/hari","Jangan masukkan kartu kalau memang tidak mau risiko tagihan","Cocok buat tes kecepatan jangka pendek saja"],url:"https://cloud.cerebras.ai/",base:"https://api.cerebras.ai/v1"},
+{name:"Hugging Face",tag:"TOKEN GRATIS",cls:"paid",cat:"",limit:"Inference tidak gratis",sub:"Token hf_ gratis dibuat, tapi akun free tidak dapat kredit Inference Providers bulanan.",desc:"Bagus buat download model open-weight. Buat manggil model hosted, sekarang harus beli kredit / PRO.",points:["Token dibuat di Settings → Access Tokens","Akun free: kredit inference bulanan = tidak ada","PRO $9/bulan termasuk kredit $2/bulan","Jangan tertipu tutorial lama soal Inference API gratis"],url:"https://huggingface.co/settings/tokens",base:"https://router.huggingface.co/v1"}
+];
+const grid=document.getElementById('grid');
+function render(){
+ const q=document.getElementById('cari').value.toLowerCase();
+ const f=document.querySelector('.chip.on').dataset.f;
+ grid.innerHTML=data.filter(d=>(f==='semua'||d.cat.includes(f))&&(d.name+' '+d.desc+' '+d.limit+' '+d.points.join(' ')).toLowerCase().includes(q))
+ .map(d=>`<article class="card">
+   <div class="top"><div class="name">${d.name}</div><span class="tag ${d.cls}">${d.tag}</span></div>
+   <div class="limit">${d.limit}<small>${d.sub}</small></div>
+   <p class="muted">${d.desc}</p>
+   <ul>${d.points.map(p=>`<li>${p}</li>`).join('')}</ul>
+   <p class="muted">Base URL<br><code>${d.base}</code></p>
+   <div class="row"><a class="btn" href="${d.url}" target="_blank" rel="noopener">Ambil key resmi</a>
+   <button class="btn alt" onclick="navigator.clipboard&&navigator.clipboard.writeText('${d.base}');this.textContent='Base URL tersalin'">Salin base URL</button></div>
+ </article>`).join('')||'<p class="muted">Tidak ketemu. Coba kata lain.</p>';
+}
+document.getElementById('cari').addEventListener('input',render);
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');render()});
+function hitung(){
+ const n=+document.getElementById('req').value||0, b=document.getElementById('butuh').value;
+ let s='';
+ if(b==='cepat') s='Mulai dari Groq buat kecepatan. Kalau request-mu di atas 100/hari, siapkan Gemini/OpenRouter sebagai cadangan.';
+ else if(b==='banyak-model') s='OpenRouter paling pas: satu key, banyak model :free. Ingat gratisnya 50 request/hari.';
+ else if(b==='website') s='Kalau situsmu di Cloudflare, pakai Workers AI dari Worker (key tetap di server). Jangan taruh key di browser pengunjung.';
+ else if(n<=50) s='Kebutuhanmu kecil: OpenRouter :free atau Groq sudah cukup buat mulai.';
+ else if(n<=100) s='Groq (100/hari per model) atau Gemini Flash-Lite bisa jadi utama, siapkan satu cadangan.';
+ else if(n<=500) s='Gemini Flash-Lite atau Cloudflare Workers AI lebih masuk akal. Tetap pasang failover ke provider kedua.';
+ else s='Di atas 500/hari jangan andalkan satu free tier. Gabungkan beberapa provider resmi dengan failover, batasi request per pengunjung, atau siapkan budget berbayar kecil.';
+ document.getElementById('hasil').textContent=s;
+}
+render();hitung();
+</script>
+</body>
+</html>
